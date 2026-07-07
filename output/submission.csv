@@ -1,0 +1,6 @@
+id,action
+sess_sim_20260522_006284-step_01,list_directory
+sess_sim_20260522_002193-step_06,web_search
+sess_sim_20260522_027895-step_06,lint_or_typecheck
+sess_sim_20260522_025078-step_06,read_file
+sess_sim_20260522_014415-step_06,glob_pattern
